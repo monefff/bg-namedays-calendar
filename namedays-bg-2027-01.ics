@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//7KEFA//BG Name Days//BG
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Именни дни | 7KEFA
+BEGIN:VEVENT
+UID:nameday-2027-01-01@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Васильовден
+DESCRIPTION:Сред празнуващите: Васил\, Василка\
+ , Василена\, Веселин\, Веселина
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-02@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Св. Силвестър
+DESCRIPTION:Сред празнуващите: Силвестър\, Сил
+ вия\, Силвана
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-04@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Имен ден: Тихомир
+DESCRIPTION:Сред празнуващите: Тихомир
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-06@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Йордановден
+DESCRIPTION:Сред празнуващите: Йордан\, Йордан
+ ка\, Богдан\, Божидар
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-07@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ивановден
+DESCRIPTION:Сред празнуващите: Иван\, Иванка\, И
+ вана\, Йоан\, Йоана
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-11@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Св. Теодосий Велики
+DESCRIPTION:Сред празнуващите: Теодосий\, Теод
+ оси\, Теодосия
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-12@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Св. Татяна
+DESCRIPTION:Сред празнуващите: Татяна\, Таня
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-14@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Имен ден: Нина\, Нино\, Адам
+DESCRIPTION:Сред празнуващите: Нина\, Нино\, Ада
+ м
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-17@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Антоновден
+DESCRIPTION:Сред празнуващите: Антон\, Антония\
+ , Андон\, Антоанета
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-18@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Атанасовден
+DESCRIPTION:Сред празнуващите: Атанас\, Атанас
+ ка\, Наско\, Наска
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-20@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Св. Евтимий
+DESCRIPTION:Сред празнуващите: Евтим\, Евтимий
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-22@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Св. Тимотей
+DESCRIPTION:Сред празнуващите: Тимотей\, Тимоф
+ ей
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-24@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Св. Ксения
+DESCRIPTION:Сред празнуващите: Ксения\, Аксени
+ я\, Оксана
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nameday-2027-01-25@7kefa.com
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Св. Григорий Богослов
+DESCRIPTION:Сред празнуващите: Григор
+URL:https://www.7kefa.com/pojelaniq/imen-den
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
