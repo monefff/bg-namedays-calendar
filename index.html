@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Интерактивен календар с 14 избрани именни дни през януари 2027 г., примери за имена и файлове за изтегляне.">
+<title>Именни дни през януари 2027 г. | 7KEFA</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172945; background: #edf2f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  header, main, footer { padding-inline: max(1.25rem, calc((100% - 66rem) / 2)); }
+  header { padding-block: 2rem 2.7rem; background: #132d52; color: #fff; }
+  .brand { color: #b7d9ff; font-weight: 800; letter-spacing: .07em; }
+  h1 { margin: 1.05rem 0 .45rem; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.08; }
+  h2 { margin: 0 0 .9rem; font-size: 1.25rem; }
+  p { line-height: 1.55; }
+  header p { margin: .25rem 0; color: #d3e2f5; }
+  main { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; gap: 1.1rem; padding-block: 1.5rem; }
+  .panel { padding: clamp(1rem, 3vw, 1.6rem); background: white; border: 1px solid #d6e1ef; border-radius: 1rem; }
+  .calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .35rem; }
+  .weekday { text-align: center; padding-bottom: .35rem; color: #405877; font-size: .79rem; font-weight: 700; }
+  .day { min-width: 0; min-height: 2.7rem; border: 1px solid transparent; border-radius: .55rem; background: #f0f3f8; color: #18395f; font: inherit; cursor: pointer; }
+  .day.available { background: #dceaff; color: #132d52; font-weight: 800; }
+  .day[aria-pressed="true"] { background: #164c87; color: #fff; }
+  :focus-visible { outline: 3px solid #0077b6; outline-offset: 3px; }
+  .legend, .date-label { color: #405877; font-size: .9rem; }
+  .date-label { margin: 0 0 .45rem; }
+  .names { margin: 0; }
+  a { color: #17558d; text-underline-offset: .15em; }
+  .downloads { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.15rem; }
+  .downloads a { border: 1px solid #b9cee5; border-radius: .5rem; padding: .5rem .75rem; font-weight: 700; }
+  footer { padding-block: .2rem 1.5rem; color: #405877; font-size: .86rem; }
+  footer p { margin: .4rem 0; }
+  @media (max-width: 640px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">7KEFA</span>
+  <h1>Именни дни през януари 2027 г.</h1>
+  <p>Избери дата, за да видиш повода и примери за имена.</p>
+</header>
+<main>
+  <section class="panel" aria-labelledby="month">
+    <h2 id="month">Януари 2027</h2>
+    <div class="calendar" id="calendar">
+      <span class="weekday">Пон</span><span class="weekday">Вт</span><span class="weekday">Ср</span><span class="weekday">Чет</span><span class="weekday">Пет</span><span class="weekday">Съб</span><span class="weekday">Нед</span>
+    </div>
+    <p class="legend" id="legend">Оцветените дати са включени в справката.</p>
+    <noscript><p>Можеш да прегледаш избраните дати в PDF календара.</p></noscript>
+  </section>
+  <section class="panel" aria-label="Справка и изтегляне">
+    <div aria-live="polite">
+      <p class="date-label" id="date-label"></p>
+      <h2 id="occasion">Избери дата</h2>
+      <p class="names" id="names">Календарът съдържа 14 избрани дати с примери за имена.</p>
+    </div>
+    <p>За актуална справка виж <a href="https://www.7kefa.com/pojelaniq/imen-den">кой има имен ден днес и утре в 7KEFA</a>.</p>
+    <div class="downloads">
+      <a href="./7KEFA-Imenni-dni-yanuari-2027.pdf">PDF за печат</a>
+      <a href="./namedays-bg-2027-01.ics" download>Изтегли ICS</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Имената са подбрани примери. Възможни са местни и семейни традиции.</p>
+  <p>Справки: <a href="https://bg-patriarshia.bg/">Българска патриаршия</a> и <a href="https://www.actualno.com/society/imeni-dni-januari-2026-g-news_2534152.html">Actualno</a>. <a href="https://github.com/monefff/bg-namedays-calendar">CSV и JSON в GitHub</a>.</p>
+</footer>
+<script>
+  const calendar = document.querySelector('#calendar');
+  const label = document.querySelector('#date-label');
+  const occasion = document.querySelector('#occasion');
+  const names = document.querySelector('#names');
+  const dateFormat = new Intl.DateTimeFormat('bg-BG', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+  });
+
+  function selectDay(button, entry) {
+    calendar.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed', 'false');
+    button.setAttribute('aria-pressed', 'true');
+    label.textContent = dateFormat.format(new Date(button.dataset.date + 'T12:00:00Z'));
+    occasion.textContent = entry?.occasion ?? 'Датата няма запис в справката';
+    names.textContent = entry
+      ? 'Сред празнуващите: ' + entry.names.join(', ') + '.'
+      : 'Избери оцветена дата или отвори дневната справка на 7KEFA.';
+  }
+
+  async function renderCalendar() {
+    const response = await fetch('./namedays-bg-2027-01.json');
+    if (!response.ok) throw new Error('Calendar unavailable');
+    const data = await response.json();
+    const entries = new Map(data.map(entry => [entry.date, entry]));
+    let firstMatch;
+    for (let i = 0; i < 4; i += 1) {
+      const blank = document.createElement('span');
+      blank.setAttribute('aria-hidden', 'true');
+      calendar.append(blank);
+    }
+    for (let day = 1; day <= 31; day += 1) {
+      const iso = '2027-01-' + String(day).padStart(2, '0');
+      const entry = entries.get(iso);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = entry ? 'day available' : 'day';
+      button.textContent = day;
+      button.dataset.date = iso;
+      button.setAttribute('aria-pressed', 'false');
+      button.setAttribute('aria-label', day + ' януари' + (entry ? ', ' + entry.occasion : ''));
+      button.addEventListener('click', () => selectDay(button, entry));
+      calendar.append(button);
+      if (entry && !firstMatch) firstMatch = button;
+    }
+    if (firstMatch) selectDay(firstMatch, entries.get(firstMatch.dataset.date));
+  }
+
+  renderCalendar().catch(() => {
+    document.querySelector('#legend').textContent = 'Календарът временно не се зарежда.';
+    occasion.textContent = 'Виж PDF справката';
+    names.textContent = 'Всички избрани дати са във файла за печат по-долу.';
+  });
+</script>
+</body>
+</html>
+
